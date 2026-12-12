@@ -1,10 +1,13 @@
 # TODO: Ask the user for an integer input
 number = int(input("Pick a number: "))
 
+for item in range (3, 31, 3)
 # TODO: Print the multiplication table for that number
 """
 Example:
 number = 3
+
+
 
 3 x 1 = 3
 3 x 2 = 6

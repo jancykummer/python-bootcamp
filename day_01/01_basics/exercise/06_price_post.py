@@ -1,11 +1,19 @@
 # Price notification template
-price_notification = "The price of {} is ${}."
+template = "The price of {} is ${}."
 
 # TODO: Post: Latte ($3.5)
-print(price_notification)
+
+message = template.format("Latte", "3.5")
+print(message)
 
 # TODO: Post: Espresso ($2.75)
-print(price_notification)
+
+message = template.format("Espresso", "2.75")
+print(message)
 
 # TODO: Post: Cappuccino ($4.0)
-print(price_notification)
+message = template.format("Cappuccino", "4.0")
+print(message)
+
+
+

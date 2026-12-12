@@ -1,4 +1,6 @@
 # TODO: Define a list of your favorite websites
-websites = []
+websites = ["Google", "Youtube", "Canvas"]
 
-# TODO: Print the entire list of websites
+
+
+
