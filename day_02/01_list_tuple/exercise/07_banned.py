@@ -1,6 +1,11 @@
 banned_words = ("moist", "break", "raise")
+no_banned_words = ()
 
 # TODO: Ask the user for a word
-# TODO: If the word is in banned_words, say "Banned"
+word = input()
 
-print("Banned")
+# TODO: If the word is in banned_words, say "Banned"
+if word in banned_words:
+    print("Banned")
+
+
