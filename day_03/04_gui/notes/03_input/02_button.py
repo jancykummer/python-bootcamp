@@ -2,7 +2,8 @@ from guizero import App, PushButton
 
 
 def say_hello():
-    print("Button pressed")
+
+    Text(app,"Button pressed")
 
 
 app = App(title="Greeter", width=300, height=150)
