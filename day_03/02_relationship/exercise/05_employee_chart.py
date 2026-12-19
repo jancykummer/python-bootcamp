@@ -9,6 +9,7 @@ class Employee:
 
 
 # TODO: Recruiter inherits from Employee. recruit(name) adds "Recruit <name>" as a task
+
 # TODO: Developer inherits from Employee. code(feature) adds "Code <feature>" as a task
 # TODO: Manager inherits from Employee. manage(team) adds "Manage <team>" as a task
 
